@@ -4,7 +4,6 @@ Este é um sistema completo de gerenciamento para escritórios de advocacia, pro
 
 ---
 
-
 ### Funcionalidades Principais
 
 * **Gestão de Processos**: Cadastro detalhado de processos, com informações de andamento, partes envolvidas e histórico de movimentações.
