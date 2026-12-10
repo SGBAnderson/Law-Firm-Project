@@ -3,7 +3,6 @@
 Este é um sistema completo de gerenciamento para escritórios de advocacia, projetado para otimizar o controle de processos, clientes, prazos e documentos. Desenvolvido com uma **stack** de tecnologias modernas, oferece uma solução robusta e intuitiva para advogados e suas equipes.
 
 ---
-
 ### Funcionalidades Principais
 
 * **Gestão de Processos**: Cadastro detalhado de processos, com informações de andamento, partes envolvidas e histórico de movimentações.
